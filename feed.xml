@@ -4,7 +4,37 @@
     <title>EndlessFractal's Threat Intel Feed</title>
     <description>A combined RSS feed of the 60 most recent articles from various sources</description>
     <link>https://endlessfractal.github.io/Threat-Intel-Feed/feed.xml</link>
-    <lastBuildDate>Fri, 18 Dec 2026 17:20:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:32:29 +0000</lastBuildDate>
+    <item>
+      <title>Italy passes social media bill for young teens, joining wave of countries banning access</title>
+      <link>https://therecord.media/italy-social-media-ban-children</link>
+      <pubDate>Fri, 18 Dec 2026 18:32:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hostelworld admits breach after guests are hit by WhatsApp booking scam</title>
+      <link>https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam</link>
+      <pubDate>Fri, 18 Dec 2026 18:30:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)</title>
+      <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/</link>
+      <pubDate>Fri, 18 Dec 2026 18:06:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
+      <link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
+      <pubDate>Fri, 18 Dec 2026 17:45:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
+      <pubDate>Fri, 18 Dec 2026 17:44:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>A not-so-secret key exposed every Govee smart device on the planet</title>
+      <link>https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet</link>
+      <pubDate>Fri, 18 Dec 2026 17:10:47 +0000</pubDate>
+    </item>
     <item>
       <title>MDASH helps teams strengthen cryptography in source code</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/</link>
@@ -91,6 +121,11 @@
       <pubDate>Fri, 18 Dec 2026 12:01:55 +0000</pubDate>
     </item>
     <item>
+      <title>CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog</link>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</title>
       <link>https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html</link>
       <pubDate>Fri, 18 Dec 2026 11:37:38 +0000</pubDate>
@@ -121,11 +156,6 @@
       <pubDate>Fri, 18 Dec 2026 09:45:00 +0000</pubDate>
     </item>
     <item>
-      <title>Crypto thefts top record $10 billion in 2026, with North Korea behind most losses</title>
-      <link>https://therecord.media/crypto-thefts-hit-record-ten-billion</link>
-      <pubDate>Fri, 18 Dec 2026 09:17:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy</title>
       <link>https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html</link>
       <pubDate>Fri, 18 Dec 2026 09:14:20 +0000</pubDate>
@@ -139,6 +169,11 @@
       <title>A new Rekoobe variant seen in the wild</title>
       <link>https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/</link>
       <pubDate>Fri, 18 Dec 2026 08:00:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
+      <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
@@ -178,6 +213,11 @@
     <item>
       <title>How to Build a Threat Actor Profile for Your Organization</title>
       <link>https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters</title>
+      <link>https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt</link>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -264,46 +304,6 @@
       <title>Redis Swaps Signing Key After Attack on Its Build Systems</title>
       <link>https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/</link>
       <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign</title>
-      <link>https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign</link>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
-      <link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
-      <pubDate>Thu, 17 Dec 2026 13:51:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-145930: Dirty Wrap Linux Kernel Vulnerability Enables Root Privilege Escalation and Container Escape</title>
-      <link>https://socprime.com/blog/cve-2026-145930-dirty-wrap-linux-kernel-vulnerability/</link>
-      <pubDate>Thu, 17 Dec 2026 13:47:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Holiday shopping? Don’t let scammers spoil the fun</title>
-      <link>https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun</link>
-      <pubDate>Thu, 17 Dec 2026 13:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120017: Critical SAP NetWeaver SAML Authentication Bypass Vulnerability Exploited in the Wild</title>
-      <link>https://socprime.com/blog/cve-2026-120017-critical-sap-netweaver-saml-bypass/</link>
-      <pubDate>Thu, 17 Dec 2026 13:40:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-131524 and CVE-2026-142383: Critical Cisco and Fortinet Vulnerabilities Actively Exploited in the Wild</title>
-      <link>https://socprime.com/blog/cve-2026-131524-and-cve-2026-142383-analysis/</link>
-      <pubDate>Thu, 17 Dec 2026 13:31:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-127507: Critical 24-Year-Old Oracle24Shell Vulnerability Enables Unauthenticated Remote Code Execution</title>
-      <link>https://socprime.com/blog/cve-2026-127507-critical-oracle24shell-rce-vulnerability/</link>
-      <pubDate>Thu, 17 Dec 2026 13:25:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142119: Critical ONLYOFFICE Workspace Vulnerability Exploited in Zero-Day Attacks</title>
-      <link>https://socprime.com/blog/cve-2026-142119-critical-onlyoffice-workspace-vulnerability-exploited-in-zero-day-attacks/</link>
-      <pubDate>Thu, 17 Dec 2026 13:18:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
