@@ -4,7 +4,32 @@
     <title>EndlessFractal's Threat Intel Feed</title>
     <description>A combined RSS feed of the 60 most recent articles from various sources</description>
     <link>https://endlessfractal.github.io/Threat-Intel-Feed/feed.xml</link>
-    <lastBuildDate>Tue, 22 Dec 2026 18:42:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:07:57 +0000</lastBuildDate>
+    <item>
+      <title>A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</title>
+      <link>https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/</link>
+      <pubDate>Tue, 22 Dec 2026 23:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
+      <link>https://blog.cloudflare.com/autonomous-waf/</link>
+      <pubDate>Tue, 22 Dec 2026 20:50:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Yazio Data Breach Impacts 26.5 Million Users</title>
+      <link>https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html</link>
+      <pubDate>Tue, 22 Dec 2026 20:33:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns</title>
+      <link>https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html</link>
+      <pubDate>Tue, 22 Dec 2026 18:56:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
+      <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
+      <pubDate>Tue, 22 Dec 2026 18:51:00 +0000</pubDate>
+    </item>
     <item>
       <title>FTC sues Roblox, alleging it failed to protect children from predators</title>
       <link>https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children</link>
@@ -66,11 +91,6 @@
       <pubDate>Tue, 22 Dec 2026 14:28:09 +0000</pubDate>
     </item>
     <item>
-      <title>Suspected cyberattack disrupts major Russian pharmacy chains</title>
-      <link>https://therecord.media/russia-pharmacies-cyberattack-outage</link>
-      <pubDate>Tue, 22 Dec 2026 14:15:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Thousands of Fake AI Agent Skills Push Windows Infostealer</title>
       <link>https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/</link>
       <pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
@@ -98,6 +118,11 @@
     <item>
       <title>Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
       <link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
@@ -256,13 +281,13 @@
       <pubDate>Mon, 21 Dec 2026 15:10:41 +0000</pubDate>
     </item>
     <item>
-      <title>“Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release</title>
-      <link>https://asec.ahnlab.com/en/97277/</link>
+      <title>Fake IT Support Call Precedes Mass SharePoint Download</title>
+      <link>https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/</link>
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Fake IT Support Call Precedes Mass SharePoint Download</title>
-      <link>https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/</link>
+      <title>“Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release</title>
+      <link>https://asec.ahnlab.com/en/97277/</link>
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -279,31 +304,6 @@
       <title>Block’s $964 Million Cash App Deal: What Changes for Users</title>
       <link>https://www.techrepublic.com/article/news-block-cash-app-doj-agreement/</link>
       <pubDate>Mon, 21 Dec 2026 13:08:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
-      <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
-      <pubDate>Mon, 21 Dec 2026 12:29:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
-      <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
-      <pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)</title>
-      <link>https://isc.sans.edu/diary/rss/33644</link>
-      <pubDate>Mon, 21 Dec 2026 12:07:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta Spies on Muse Conversations</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
-      <pubDate>Mon, 21 Dec 2026 12:02:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quest Diagnostics reveals scale of breach as 2.45 million patients are notified</title>
-      <link>https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified</link>
-      <pubDate>Mon, 21 Dec 2026 11:59:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
