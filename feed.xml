@@ -4,7 +4,27 @@
     <title>EndlessFractal's Threat Intel Feed</title>
     <description>A combined RSS feed of the 60 most recent articles from various sources</description>
     <link>https://endlessfractal.github.io/Threat-Intel-Feed/feed.xml</link>
-    <lastBuildDate>Wed, 23 Dec 2026 00:07:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:15:42 +0000</lastBuildDate>
+    <item>
+      <title>U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog</title>
+      <link>https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+      <pubDate>Wed, 23 Dec 2026 07:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
+      <pubDate>Wed, 23 Dec 2026 03:35:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Defending against a critical JSON.parse vulnerability in Node.js</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</link>
+      <pubDate>Wed, 23 Dec 2026 02:43:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)</title>
+      <link>https://isc.sans.edu/diary/rss/33652</link>
+      <pubDate>Wed, 23 Dec 2026 02:00:02 +0000</pubDate>
+    </item>
     <item>
       <title>A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</title>
       <link>https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/</link>
@@ -73,6 +93,11 @@
     <item>
       <title>Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs</title>
       <link>https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/</link>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ransom &amp; Dark Web Issues Week 4, December 2026</title>
+      <link>https://asec.ahnlab.com/en/97314/</link>
       <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -279,31 +304,6 @@
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
       <pubDate>Mon, 21 Dec 2026 15:10:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fake IT Support Call Precedes Mass SharePoint Download</title>
-      <link>https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/</link>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>“Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release</title>
-      <link>https://asec.ahnlab.com/en/97277/</link>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks</title>
-      <link>https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/</link>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing global rate limiting</title>
-      <link>https://blog.cloudflare.com/global-rate-limiting/</link>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Block’s $964 Million Cash App Deal: What Changes for Users</title>
-      <link>https://www.techrepublic.com/article/news-block-cash-app-doj-agreement/</link>
-      <pubDate>Mon, 21 Dec 2026 13:08:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
