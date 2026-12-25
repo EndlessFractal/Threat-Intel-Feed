@@ -4,7 +4,12 @@
     <title>EndlessFractal's Threat Intel Feed</title>
     <description>A combined RSS feed of the 60 most recent articles from various sources</description>
     <link>https://endlessfractal.github.io/Threat-Intel-Feed/feed.xml</link>
-    <lastBuildDate>Thu, 24 Dec 2026 23:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:29:51 +0000</lastBuildDate>
+    <item>
+      <title>Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People</title>
+      <link>https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html</link>
+      <pubDate>Fri, 25 Dec 2026 01:45:20 +0000</pubDate>
+    </item>
     <item>
       <title>KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users</title>
       <link>https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html</link>
@@ -299,11 +304,6 @@
       <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
       <pubDate>Wed, 23 Dec 2026 03:35:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Defending against a critical JSON.parse vulnerability in Node.js</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</link>
-      <pubDate>Wed, 23 Dec 2026 02:43:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
