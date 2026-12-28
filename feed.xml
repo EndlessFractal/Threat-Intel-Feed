@@ -4,11 +4,96 @@
     <title>EndlessFractal's Threat Intel Feed</title>
     <description>A combined RSS feed of the 60 most recent articles from various sources</description>
     <link>https://endlessfractal.github.io/Threat-Intel-Feed/feed.xml</link>
-    <lastBuildDate>Mon, 28 Dec 2026 04:36:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:29:26 +0000</lastBuildDate>
+    <item>
+      <title>Abuse with RMMs: The Needle in a Haystack</title>
+      <link>https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/</link>
+      <pubDate>Mon, 28 Dec 2026 15:00:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>French law firm whose clients include Telegram’s Durov confirms cyberattack</title>
+      <link>https://therecord.media/france-cyberattack-ransomware-anubis</link>
+      <pubDate>Mon, 28 Dec 2026 14:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google Brings Phone-Based Passkey Sign-Ins to Cars With Google Built-in</title>
+      <link>https://www.techrepublic.com/article/news-google-passkeys-phone-cars-google-built-in/</link>
+      <pubDate>Mon, 28 Dec 2026 13:39:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Christmas cyberattack on Krakow disrupts parking payments, municipal services</title>
+      <link>https://therecord.media/krakow-poland-cyberattack-outages</link>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Backdoor in Debian Linux</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html</link>
+      <pubDate>Mon, 28 Dec 2026 12:03:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026: The year cybercriminals hired an AI workforce</title>
+      <link>https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce</link>
+      <pubDate>Mon, 28 Dec 2026 11:46:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>What happens after infection? A look at common C2 communication methods</title>
+      <link>https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</link>
+      <pubDate>Mon, 28 Dec 2026 11:00:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027, Year of the Defender</title>
+      <link>https://www.security.com/expert-perspectives/2027-year-defender</link>
+      <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects</title>
+      <link>https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html</link>
+      <pubDate>Mon, 28 Dec 2026 10:52:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions</title>
+      <link>https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html</link>
+      <pubDate>Mon, 28 Dec 2026 09:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware</title>
+      <link>https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html</link>
+      <pubDate>Mon, 28 Dec 2026 08:19:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>A week in security (December 21 – December 27)</title>
+      <link>https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2</link>
+      <pubDate>Mon, 28 Dec 2026 08:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
+      <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+      <pubDate>Mon, 28 Dec 2026 05:46:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+      <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+      <pubDate>Mon, 28 Dec 2026 04:34:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</title>
+      <link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+      <pubDate>Mon, 28 Dec 2026 04:16:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</title>
+      <link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+      <pubDate>Mon, 28 Dec 2026 03:49:24 +0000</pubDate>
+    </item>
     <item>
       <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
       <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
       <pubDate>Mon, 28 Dec 2026 03:04:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deepfake Voice Cloning: How the Sophos Red Team Built a Tool to Perform Whaling</title>
+      <link>https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Vodafone UK Contacts 25,000 Customers After Cyberattack</title>
@@ -56,24 +141,9 @@
       <pubDate>Sun, 27 Dec 2026 00:02:40 +0000</pubDate>
     </item>
     <item>
-      <title>Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access</title>
-      <link>https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html</link>
-      <pubDate>Sat, 26 Dec 2026 18:02:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan</title>
-      <link>https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html</link>
-      <pubDate>Sat, 26 Dec 2026 14:24:13 +0000</pubDate>
-    </item>
-    <item>
       <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
       <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
       <pubDate>Sat, 26 Dec 2026 08:47:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron</title>
-      <link>https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html</link>
-      <pubDate>Sat, 26 Dec 2026 07:40:51 +0000</pubDate>
     </item>
     <item>
       <title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
@@ -234,76 +304,6 @@
       <title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
       <pubDate>Wed, 23 Dec 2026 22:22:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>MoneyGram agrees to $5 million settlement after 2024 cyberattack</title>
-      <link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
-      <pubDate>Wed, 23 Dec 2026 21:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>City of Omaha confirms ransomware attack as states declare cyber emergencies</title>
-      <link>https://therecord.media/omaha-cyberattack-ransomware-nebraska</link>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-      <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
-      <pubDate>Wed, 23 Dec 2026 19:36:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Smashing Security podcast #498: Christmas special 2026</title>
-      <link>https://grahamcluley.com/smashing-security-podcast-498/</link>
-      <pubDate>Wed, 23 Dec 2026 19:15:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
-      <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
-      <pubDate>Wed, 23 Dec 2026 16:50:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fidelity becomes latest UK investment platform to report data breach</title>
-      <link>https://therecord.media/fidelity-uk-investment-platform-data-breach</link>
-      <pubDate>Wed, 23 Dec 2026 16:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
-      <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
-      <pubDate>Wed, 23 Dec 2026 16:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</title>
-      <link>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</link>
-      <pubDate>Wed, 23 Dec 2026 15:43:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
-      <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
-      <pubDate>Wed, 23 Dec 2026 15:29:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>MOTT Botnet Targets Exposed Android Devices in 83 Countries</title>
-      <link>https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/</link>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Roblox Faces FTC Child Safety Lawsuit: What Users Should Know</title>
-      <link>https://www.techrepublic.com/article/news-roblox-ftc-child-safety-lawsuit/</link>
-      <pubDate>Wed, 23 Dec 2026 14:23:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>I tried to delete my online accounts to protect myself from cyber-attacks. Here’s what happened</title>
-      <link>https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia</link>
-      <pubDate>Wed, 23 Dec 2026 14:00:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix</title>
-      <link>https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/</link>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The job interview that led to Binance’s $6.3 billion crypto heist</title>
-      <link>https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist</link>
-      <pubDate>Wed, 23 Dec 2026 13:33:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
