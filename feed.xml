@@ -4,7 +4,52 @@
     <title>EndlessFractal's Threat Intel Feed</title>
     <description>A combined RSS feed of the 60 most recent articles from various sources</description>
     <link>https://endlessfractal.github.io/Threat-Intel-Feed/feed.xml</link>
-    <lastBuildDate>Fri, 01 Jan 2027 09:15:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:55:45 +0000</lastBuildDate>
+    <item>
+      <title>North Korea, Where Cybercrime Pays the State’s Bills</title>
+      <link>https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html</link>
+      <pubDate>Fri, 01 Jan 2027 16:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Good, the Bad and the Ugly in Cybersecurity - Week 1 (2027)</title>
+      <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/</link>
+      <pubDate>Fri, 01 Jan 2027 14:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)</title>
+      <link>https://isc.sans.edu/diary/rss/33666</link>
+      <pubDate>Fri, 01 Jan 2027 13:20:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor</title>
+      <link>https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html</link>
+      <pubDate>Fri, 01 Jan 2027 12:38:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>The 30-minute New Year security reset</title>
+      <link>https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset</link>
+      <pubDate>Fri, 01 Jan 2027 12:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cyberattacks Disrupt Services of European Banks</title>
+      <link>https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html</link>
+      <pubDate>Fri, 01 Jan 2027 11:34:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
+      <link>https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html</link>
+      <pubDate>Fri, 01 Jan 2027 11:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
+      <link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
+      <pubDate>Fri, 01 Jan 2027 11:20:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years</title>
+      <link>https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</link>
+      <pubDate>Fri, 01 Jan 2027 10:32:44 +0000</pubDate>
+    </item>
     <item>
       <title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
       <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
@@ -216,16 +261,6 @@
       <pubDate>Wed, 30 Dec 2026 10:56:00 +0000</pubDate>
     </item>
     <item>
-      <title>P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos</title>
-      <link>https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html</link>
-      <pubDate>Wed, 30 Dec 2026 09:53:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Leaked.cx shuts down after massive data breach exposed 325,000 accounts</title>
-      <link>https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html</link>
-      <pubDate>Wed, 30 Dec 2026 08:36:09 +0000</pubDate>
-    </item>
-    <item>
       <title>AI agents could be tasked with running disinformation drives, experts warn</title>
       <link>https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation</link>
       <pubDate>Wed, 30 Dec 2026 08:00:16 +0000</pubDate>
@@ -256,11 +291,6 @@
       <pubDate>Tue, 29 Dec 2026 23:17:21 +0000</pubDate>
     </item>
     <item>
-      <title>Hackers Breach Google Testing Environment and Steal Gemini Code</title>
-      <link>https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html</link>
-      <pubDate>Tue, 29 Dec 2026 21:11:23 +0000</pubDate>
-    </item>
-    <item>
       <title>When Local AI Needs Cloud Help, What Should Leave Your PC? Ollama Co-Founder Weighs In</title>
       <link>https://www.techrepublic.com/article/local-ai-cloud-handoff-ollama/</link>
       <pubDate>Tue, 29 Dec 2026 18:53:43 +0000</pubDate>
@@ -274,36 +304,6 @@
       <title>Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</title>
       <link>https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html</link>
       <pubDate>Tue, 29 Dec 2026 16:11:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough</title>
-      <link>https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</link>
-      <pubDate>Tue, 29 Dec 2026 16:07:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)</title>
-      <link>https://isc.sans.edu/diary/rss/33660</link>
-      <pubDate>Tue, 29 Dec 2026 15:39:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ransom &amp; Dark Web Issues Week 5, December 2026</title>
-      <link>https://asec.ahnlab.com/en/97468/</link>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why Even the Highly Secure iPhone Isn’t Completely Safe</title>
-      <link>https://asec.ahnlab.com/en/97441/</link>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Upgrade to Microsoft Windows 11 Home for Just $10</title>
-      <link>https://www.techrepublic.com/article/microsoft-windows-11-home/</link>
-      <pubDate>Tue, 29 Dec 2026 14:30:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data</title>
-      <link>https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data</link>
-      <pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
